@@ -6,6 +6,7 @@ Aplicación de consola desarrollada en Java para la gestión de clientes, produc
 
 * **Mauricio Correa**
 * **Martín Acosta**
+  **Repositorio:** [https://github.com/whoismao/proyecto-poo](https://github.com/whoismao/proyecto-poo.git)
 
 ## Requisitos previos
 
